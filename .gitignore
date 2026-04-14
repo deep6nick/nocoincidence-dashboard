@@ -1,0 +1,19 @@
+# Never commit credentials or internal data
+.env
+*.env
+.nocoincidence.env
+contacts.json
+deals.json
+procedures_matches.json
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
